@@ -1,0 +1,21 @@
+Rows: 1,824
+Columns: 9
+Duplicate (country,date) rows: 0
+
+Missing values by column:
+  baseline_cf_30d: 6
+  variance_to_baseline: 6
+  country: 0
+  date: 0
+  avg_capacity_mw: 0
+  energy_mwh: 0
+  points: 0
+  missing_generation: 0
+  capacity_factor: 0
+
+Capacity factor outside [0,1]: 0
+Variance-to-baseline abs > 0.15 (flagged): 1
+
+Date span (days): 1,824
+Start date: 2015-01-01
+End date: 2019-12-30
