@@ -2,7 +2,7 @@
 
 Takes raw 15-minute solar generation data and turns it into daily KPIs you can actually read in a dashboard. Built this as a portfolio project — Germany's OPSD dataset, Looker Studio for the visuals.
 
-The pipeline goes: raw time-series → daily aggregation → QA → anomaly flags → dashboard CSV. Nothing fancy, but it works end to end.
+Pipeline: raw time-series → daily aggregation → QA → anomaly flags → dashboard dataset.
 
 ---
 
@@ -140,7 +140,7 @@ Visuals that worked well:
 
 ---
 
-## A few things worth knowing
+## Notes
 - The anomaly threshold is defined in `src/metrics.py` — adjust it if the flagging feels too aggressive or too loose for your data.
 - If you swap countries, double-check the column names in the OPSD file. They vary slightly.
 - `baseline_cf_30d` blanks in the first few rows are not a bug — it just needs a few days of history before it kicks in.
